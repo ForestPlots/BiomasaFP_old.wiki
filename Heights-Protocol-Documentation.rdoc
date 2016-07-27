@@ -20,4 +20,3 @@ Models were parameterised using all height measurements in a plot (pooled across
 
 
 
-![](http://www.forestplots.net/Themes/Default/images/forest-plots-net-logo.png)
